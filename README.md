@@ -32,6 +32,7 @@ Five cards for Bambu Lab printers on Home Assistant dashboards, in one file:
 - No helpers, no automations: the job list comes from Home Assistant's own history.
 - They add to the integration's own cards, which cover the live print, controls and a single AMS.
 - Follow your theme, number and time format and currency. English and German texts built in, other languages use English.
+- Visual editors for every option, in English and German.
 - One JavaScript file, no build step, no dependencies.
 
 Developed with an H2C and AMS 2 Pro and AMS HT units. Other models should work, because the cards only use what the
