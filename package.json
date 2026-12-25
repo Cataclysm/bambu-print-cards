@@ -1,12 +1,12 @@
 {
   "name": "bambu-print-cards",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Home Assistant dashboard cards for Bambu Lab printers: print jobs with energy and cost, AMS overview, hotend rack, filament stock",
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "test": "node tests/test-jobs.mjs && node tests/test-ams.mjs && node tests/test-other.mjs && node tests/test-design.mjs"
+    "test": "node tests/test-jobs.mjs && node tests/test-ams.mjs && node tests/test-other.mjs && node tests/test-editor.mjs && node tests/test-design.mjs"
   },
   "devDependencies": {
     "jsdom": "^26.0.0"
