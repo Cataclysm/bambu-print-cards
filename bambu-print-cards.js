@@ -653,7 +653,7 @@ ha-card.boxed { padding-top:10px; }
 .wn { position:absolute; top:-8px; right:-9px; --mdc-icon-size:16px; display:inline-flex; color:var(--_w); filter:drop-shadow(0 0 2px rgba(0,0,0,.9)); }
 .tx { display:flex; flex-direction:column; align-items:center; min-width:0; max-width:100%; line-height:14px; }
 .tx span { font-size:11px; color:var(--primary-text-color); max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .tx .v, .tx .v span, .tx .g, .sp.empty .tx span { color:var(--secondary-text-color); } .tx .g { font-variant-numeric:tabular-nums; } .tx .g.lo { color:var(--_w); }
-.tx .rv { display:inline-flex; align-items:center; gap:2px; } .rf { --mdc-icon-size:12px; display:inline-flex; flex:none; opacity:.8; position:relative; top:-1px; }
+.tx .rv { display:inline-flex; align-items:center; gap:2px; } .rf { --mdc-icon-size:12px; display:inline-flex; flex:none; opacity:.8; }
 .sl.one .sp { flex-direction:row; gap:8px; } .sl.one .tx { align-items:flex-start; } .sl.one .tx span { font-size:12px; } .sl.one .sp.empty .tx span + span, .sl.one .sp.na .tx span + span { display:none; }
 `;
     _normalize(c) {
