@@ -644,6 +644,7 @@ ha-card.boxed { padding-top:10px; }
 .sp { display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; min-width:0; padding:4px 2px; border-radius:10px; position:relative; }
 .sl:not(.one) .sp { background:${layer(84)}; box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--primary-text-color, #fff) 8%, transparent); }
 .sp.act { background:linear-gradient(var(--_ab), var(--_ab)), ${layer(91)}; } .sl:not(.one) .sp.act { background:linear-gradient(var(--_ab), var(--_ab)), ${layer(84)}; box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--_a) 50%, transparent); }
+@media (hover:hover) { .sp:hover { filter:brightness(1.15); } }
 .sp .no { position:absolute; top:5px; left:5px; width:18px; height:18px; border-radius:50%; display:grid; place-items:center; font-size:11px; line-height:1; font-weight:700; color:var(--primary-text-color); background:color-mix(in srgb, var(--primary-text-color, #fff) 12%, transparent); }
 .sp.act .no { color:var(--_at); background:var(--_a); }
 .rg { width:34px; height:34px; border-radius:50%; display:grid; place-items:center; flex:none; } .sp.act .rg { box-shadow:0 0 0 2px var(--_a); } .sp.warn .rg { box-shadow:0 0 0 2px var(--_w); }
@@ -722,6 +723,7 @@ ha-card.boxed { padding-top:10px; }
     static CSS = `
 .rk { display:flex; flex-direction:column; gap:2px; margin:4px 0 8px; } .rk:last-child { margin-bottom:0; }
 .hr { display:grid; grid-template-columns:14px 22px minmax(0,1fr) auto; align-items:center; column-gap:10px; padding:5px 8px; border-radius:10px; }
+@media (hover:hover) { .hr[data-e]:hover { background:color-mix(in srgb, var(--primary-text-color, #fff) 5%, transparent); } .hr.act[data-e]:hover { background:var(--_ab); filter:brightness(1.15); } }
 .hr .no { font-size:12px; color:var(--secondary-text-color); text-align:center; } .hr i { width:22px; height:22px; border-radius:50%; border:2px solid color-mix(in srgb, var(--primary-text-color, #fff) 15%, transparent); box-sizing:border-box; }
 .hr .n { min-width:0; font-size:13px; line-height:16px; color:var(--primary-text-color); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .hr .n.one { display:flex; align-items:center; min-height:30px; }
 .hr .n small { display:block; font-size:11px; line-height:14px; color:var(--secondary-text-color); overflow:hidden; text-overflow:ellipsis; }
